@@ -1,3 +1,5 @@
+import type { Vue3PracticeTaskPayload } from '#/api';
+
 import { ref } from 'vue';
 
 import { defineStore } from 'pinia';
@@ -8,7 +10,6 @@ import {
   getVue3PracticeTaskListApi,
   getVue3PracticeTipsApi,
   updateVue3PracticeTaskApi,
-  type Vue3PracticeTaskPayload,
 } from '#/api';
 
 export const useVue3PracticeStore = defineStore('vue3-practice', () => {

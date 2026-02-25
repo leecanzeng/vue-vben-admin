@@ -26,9 +26,8 @@ import { useVue3PracticeStore } from '#/store';
 defineOptions({ name: 'Vue3PracticeDemo' });
 
 const practiceStore = useVue3PracticeStore();
-const { loadedAt, loading, taskList, taskLoading, tips } = storeToRefs(
-  practiceStore,
-);
+const { loadedAt, loading, taskList, taskLoading, tips } =
+  storeToRefs(practiceStore);
 
 const formState = reactive<Vue3PracticeTaskPayload>({
   content: '',
@@ -154,7 +153,10 @@ onMounted(async () => {
     <Card class="mb-4" title="新增学习任务（POST）">
       <Form layout="vertical">
         <Form.Item label="标题" required>
-          <Input v-model:value="formState.title" placeholder="例如：学习组合式 API" />
+          <Input
+            v-model:value="formState.title"
+            placeholder="例如：学习组合式 API"
+          />
         </Form.Item>
         <Form.Item label="内容">
           <Input.TextArea
@@ -167,7 +169,11 @@ onMounted(async () => {
           <Select v-model:value="formState.status" :options="statusOptions" />
         </Form.Item>
         <Space>
-          <Button type="primary" :loading="taskLoading" @click="handleCreateSubmit">
+          <Button
+            type="primary"
+            :loading="taskLoading"
+            @click="handleCreateSubmit"
+          >
             提交表单
           </Button>
           <Button @click="resetForm">清空</Button>
