@@ -21,6 +21,14 @@ const routes: RouteRecordRaw[] = [
         path: '/demos/ant-design',
         component: () => import('#/views/demos/antd/index.vue'),
       },
+      {
+        meta: {
+          title: 'Vue3迁移实战',
+        },
+        name: 'Vue3PracticeDemos',
+        path: '/demos/vue3-practice',
+        component: () => import('#/views/demos/vue3-practice/index.vue'),
+      },
     ],
   },
 ];
